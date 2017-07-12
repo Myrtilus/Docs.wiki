@@ -2,7 +2,7 @@
  {.western}
 =
 
-[User Side API](#h.bns0cvcutnsm)
+[User Side API](https://github.com/Myrtilus/Docs/wiki/Version-1-API#user-side-api-western)
 
 [Unsigned Requests](#h.eyfvgkgm8sde)
 
