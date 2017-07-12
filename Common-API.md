@@ -55,7 +55,7 @@ icon : "url"
 
 **Example Response**
 
-'
+`
 
 {
 
@@ -79,7 +79,7 @@ icon : "url"
 
 }
 
-'
+`
 
 ### Getting a particular Information Page {.western}
 
