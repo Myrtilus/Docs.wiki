@@ -16,10 +16,10 @@ Common API
 /application/pages	
 
 **Request Method**
-GET
+'GET'
 
 **Parameters**
-No Parameters required.
+'No Parameters required'
 
 **Example Response**
 
