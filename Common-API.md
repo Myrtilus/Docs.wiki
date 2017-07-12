@@ -39,7 +39,7 @@ icon : "url"
 
 ***
 
-### Retrieving the list of information pages**
+### Retrieving the list of information pages
 
 **API Endpoint**
 
@@ -50,14 +50,10 @@ icon : "url"
 `GET`
 
 **Parameters**
-
 `No Parameters required`
 
 **Example Response**
-
-`
-
-{
+`{
 
 success: true,
 
