@@ -13,13 +13,13 @@ Common API
 ### Getting the list of all Information Pages
 
 **API Endpoint**
-/application/pages	
+`/application/pages`
 
 **Request Method**
-'GET'
+`GET`
 
 **Parameters**
-'No Parameters required'
+`No Parameters required`
 
 **Example Response**
 
