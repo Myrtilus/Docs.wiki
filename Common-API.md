@@ -23,7 +23,7 @@ No Parameters required.
 
 **Example Response**
 
-{
+`{
 success: true,
 informations: [
 {
@@ -34,6 +34,7 @@ icon : "url"
 },
 ]
 }
+`
 
 
 ***
