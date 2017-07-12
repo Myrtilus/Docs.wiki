@@ -8,9 +8,35 @@ Common API
 
 [Forgot Password](https://github.com/Myrtilus/Docs/wiki/Common-API#forgot-password-western)
 
-### Getting the list of all Information Pages {.western}
+***
 
-\
+### Getting the list of all Information Pages
+
+**API Endpoint**
+/application/pages	
+
+**Request Method**
+GET
+
+**Parameters**
+No Parameters required.
+
+**Example Response**
+
+{
+success: true,
+informations: [
+{
+id: "2",
+title: "About us",
+content: "<p>edd dskjcn<strong> dcsocm<\/strong><\/p>\ \ ",
+icon : "url"
+},
+]
+}
+
+
+***
 
 Retrieving the list of information pages
 
