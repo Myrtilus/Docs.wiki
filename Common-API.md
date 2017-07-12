@@ -24,20 +24,24 @@ Common API
 **Example Response**
 
 `{
-success: true,
-informations: [
+"success": true,
+"types": [
 {
-id: "2",
-title: "About us",
-content: "<p>edd dskjcn<strong> dcsocm<\/strong><\/p>\ \ ",
-icon : "url"
-},
+"id": "1",
+"name": "Benz",
+"icon": "https:\/\/wag-prabakaran.s3.amazonaws.com\/14158620471615367883",
+"is_default": "1",
+"price_per_unit_time": "50.00",
+"price_per_unit_distance": "50.00",
+"base_price": "500.00"
+}
 ]
 }
 `
 
 
 ***
+
 
 ### Retrieving the list of information pages
 
@@ -53,29 +57,7 @@ icon : "url"
 `No Parameters required`
 
 **Example Response**
-`{
-
-success: true,
-
-informations: [
-
-{
-
-id: "2",
-
-title: "About us",
-
-content: "\<p\>edd dskjcn\<strong\> dcsocm\<\\/strong\>\<\\/p\>\\ \\ ",
-
-icon : "url"
-
-},
-
-]
-
-}
-
-`
+``
 
 ### Getting a particular Information Page {.western}
 
