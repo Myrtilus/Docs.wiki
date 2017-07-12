@@ -1,12 +1,12 @@
 Common API
 
-[Getting the list of all Information Pages](#h.eb0au2ct3mt5)
+[Getting the list of all Information Pages](https://github.com/Myrtilus/Docs/wiki/Common-API#getting-the-list-of-all-information-pages-western)
 
-[Getting a particular Information Page](#h.xguawgapr12p)
+[Getting a particular Information Page](https://github.com/Myrtilus/Docs/wiki/Common-API#getting-a-particular-information-page-western)
 
-[Getting the list of all Types](#h.l3du7p7dvatb)
+[Getting the list of all Types](https://github.com/Myrtilus/Docs/wiki/Common-API#getting-the-list-of-all-types-western)
 
-[Forgot Password](#h.lawziyogd8yh)
+[Forgot Password](https://github.com/Myrtilus/Docs/wiki/Common-API#forgot-password-western)
 
 ### Getting the list of all Information Pages {.western}
 
