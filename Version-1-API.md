@@ -4,55 +4,55 @@
 
 [User Side API](https://github.com/Myrtilus/Docs/wiki/Version-1-API#user-side-api-western)
 
-[Unsigned Requests](#h.eyfvgkgm8sde)
+[Unsigned Requests](https://github.com/Myrtilus/Docs/wiki/Version-1-API#unsigned-requests-western)
 
-[User Registration](#h.8um5rwpocfbr)
+[User Registration](https://github.com/Myrtilus/Docs/wiki/Version-1-API#user-registration-western)
 
-[User Login](#h.evv4rcmn0w1f)
+[User Login](https://github.com/Myrtilus/Docs/wiki/Version-1-API#user-login-western)
 
-[Signed Requests](#h.2qn3oss9ly0b)
+[Signed Requests](https://github.com/Myrtilus/Docs/wiki/Version-1-API#signed-requests-western)
 
-[Updating Profile](#h.14y23qvo4t8)
+[Updating Profile](https://github.com/Myrtilus/Docs/wiki/Version-1-API#updating-profile-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Update User Location](#h.13q7q0v9vhap)
+[Update User Location](https://github.com/Myrtilus/Docs/wiki/Version-1-API#update-user-location-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Updating Thing](#h.1ibval99igou)
+[Updating Thing](https://github.com/Myrtilus/Docs/wiki/Version-1-API#updating-thing-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Adding Payment Token](#h.v41e7zbkb4qo)
+[Adding Payment Token](https://github.com/Myrtilus/Docs/wiki/Version-1-API#adding-payment-token-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Removing a Payment Token](#h.fkbelh82nmsm)
+[Removing a Payment Token](https://github.com/Myrtilus/Docs/wiki/Version-1-API#removing-a-payment-token-western)
 
-[Retrieve all cards](#h.ftxblpe3b4f6)
+[Retrieve all cards](https://github.com/Myrtilus/Docs/wiki/Version-1-API#retrieve-all-cards-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Creating a referral code](#h.3n83aoo9rjyw)
+[Creating a referral code](https://github.com/Myrtilus/Docs/wiki/Version-1-API#creating-a-referral-code-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Retrieving Referral Code & Credits](#h.ftt16lzcy1kz)
+[Retrieving Referral Code & Credits](https://github.com/Myrtilus/Docs/wiki/Version-1-API#retrieving-referral-code--credits-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Applying referral code](#h.gnehd9yaqqf2)
+[Applying referral code](https://github.com/Myrtilus/Docs/wiki/Version-1-API#applying-referral-code-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Get available Providers](#h.648xd0f3vpnd)
+[Get available Providers](https://github.com/Myrtilus/Docs/wiki/Version-1-API#get-available-providers-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Select Provider](#h.gm5paxpv9co)
+[Select Provider](https://github.com/Myrtilus/Docs/wiki/Version-1-API#select-provider-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Cancel Request](#h.bvftzq8s4tys)
+[Cancel Request](https://github.com/Myrtilus/Docs/wiki/Version-1-API#cancel-request-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Creating a Service Request](#h.m8yrw8f7yq0x)
+[Creating a Service Request](https://github.com/Myrtilus/Docs/wiki/Version-1-API#creating-a-service-request-western)
 
-[Check Request](#h.ylbjk0sxyyqk)
+[Check Request](https://github.com/Myrtilus/Docs/wiki/Version-1-API#check-request-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Ongoing Request](#h.9vcryizh2ca6)
+[Ongoing Request](https://github.com/Myrtilus/Docs/wiki/Version-1-API#ongoing-request-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Cancel a Request](#h.xcvkasqs9mw0)
+[Cancel a Request](https://github.com/Myrtilus/Docs/wiki/Version-1-API#cancel-a-request-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Path of Request](#h.4kacoik3w32)
+[Path of Request](https://github.com/Myrtilus/Docs/wiki/Version-1-API#path-of-request-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[View Request History](#h.fxpnqdaevi2k)
+[View Request History](https://github.com/Myrtilus/Docs/wiki/Version-1-API#view-request-history-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Reviewing a Provider](#h.ih94dfiqugjx)
+[Reviewing a Provider](https://github.com/Myrtilus/Docs/wiki/Version-1-API#reviewing-a-provider-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Provider Side API](#h.2zm00nqrko2i)
+[Provider Side API](https://github.com/Myrtilus/Docs/wiki/Version-1-API#provider-side-api-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
-[Unsigned Requests](#h.6i3nevuczc0n)
+[Unsigned Requests](https://github.com/Myrtilus/Docs/wiki/Version-1-API#unsigned-requests-western-styleline-height-100-page-break-inside-avoid-page-break-after-avoid)
 
 [Login](#h.nrvpu07ts2l0)
 
