@@ -39,31 +39,23 @@ icon : "url"
 
 ***
 
-Retrieving the list of information pages
-
-\
+### Retrieving the list of information pages**
 
 **API Endpoint**
 
-**/application/pages**
-
-\
+`/application/pages`
 
 **Request Method**
 
-**GET**
-
-\
+`GET`
 
 **Parameters**
 
-No Parameters required.
-
-\
+`No Parameters required`
 
 **Example Response**
 
-\
+'
 
 {
 
@@ -87,7 +79,7 @@ icon : "url"
 
 }
 
-\
+'
 
 ### Getting a particular Information Page {.western}
 
