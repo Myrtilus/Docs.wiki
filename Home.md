@@ -7,7 +7,7 @@ Version 1 API
 
 
 ## Common Operations
-### [Common Operations Guide](#)
+### [Common Operations Guide]
 * [Getting Started](#)
 * [Authentication](#)
 * [Webhooks](#)
