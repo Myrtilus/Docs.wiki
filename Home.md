@@ -13,12 +13,13 @@ Version 1 API
 * [Webhooks](#)
 ### [Common API Reference](https://github.com/Myrtilus/Docs/wiki/Common-API-Reference)
 
-### Passenger Operations
+## Passenger Operations
+### [Passenger Operations Guide](https://github.com/Myrtilus/Docs/wiki/Passenger-Guide)
 * [Getting Started](#)
 * [Authentication](#)
 * [Webhooks](#)
-* [Passenger Guide](https://github.com/Myrtilus/Docs/wiki/Passenger-Guide)
-* [Passenger API Reference](https://github.com/Myrtilus/Docs/wiki/User-Side-API)
+* [Passenger Guide]
+### [Passenger API Reference](https://github.com/Myrtilus/Docs/wiki/User-Side-API)
 
 ### Diver / Handler Operations
 * [Diver / Handler Guide](#)
