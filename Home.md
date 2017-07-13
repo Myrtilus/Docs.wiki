@@ -15,7 +15,7 @@ Version 1 API
 
 ## Passenger Operations
 [Passenger Operations Guide](https://github.com/Myrtilus/Docs/wiki/Passenger-Operations-Guide)
-* [Getting Started](#)
+* [Getting Started](https://github.com/Myrtilus/Docs/wiki/Passenger-Operations-Guide#)
 * [Authentication](#)
 * [Webhooks](#)
 * [Passenger Guide]
