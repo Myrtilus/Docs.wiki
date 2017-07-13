@@ -11,7 +11,7 @@ Version 1 API
 * [Getting Started](#)
 * [Authentication](#)
 * [Webhooks](#)
-* [Common API Reference]https://github.com/Myrtilus/Docs/wiki/Common-API-Reference)
+* [Common API Reference](https://github.com/Myrtilus/Docs/wiki/Common-API-Reference)
 
 ### Passenger Operations
 * [Getting Started](#)
