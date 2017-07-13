@@ -14,7 +14,7 @@ Version 1 API
 ### [Common API Reference](https://github.com/Myrtilus/Docs/wiki/Common-API-Reference)
 
 ## Passenger Operations
-### [Passenger Operations Guide](https://github.com/Myrtilus/Docs/wiki/Passenger-Guide)
+[Passenger Operations Guide](https://github.com/Myrtilus/Docs/wiki/Passenger-Guide)
 * [Getting Started](#)
 * [Authentication](#)
 * [Webhooks](#)
