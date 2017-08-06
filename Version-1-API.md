@@ -215,16 +215,16 @@ ID.
 | X| first_name| String |Passenger Firstname  |
 | X| last_name | String |Passenger Lastname |
 | X| email| Email  |Passenger Active e-mail Address |
-| X| phone| String  |Passenger Active cell phone number  |
+| | phone| String  |Passenger Active cell phone number  |
 | X| password| String  |Passenger Password|
-| X| picture| file  |Passenger Picture if any|
+| | picture| file  |Passenger Picture if any|
 | X| device_token | String  | device token for mobile |
 | X| device_type | String  | required value in:android,ios  |
-| X| bio| String  | for bio sign-in, this is optional |
-| X| address| String  |Passenger current address|
-| X| state| String  |Passenger current State  |
-| X| country| String  |Passenger Country|
-| X| zipcode| String  |Passenger Zip code|
+| | bio| String  | for bio sign-in, this is optional |
+| | address| String  |Passenger current address|
+| | state| String  |Passenger current State  |
+| | country| String  |Passenger Country|
+| | zipcode| String  |Passenger Zip code|
 | X| login_by| String  | required value in:manual,facebook,google |
 
   -------------- ------------------------ ------------ -------------------------------------------------
