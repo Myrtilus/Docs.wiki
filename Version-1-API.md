@@ -179,6 +179,8 @@
 User Side API {.western}
 =============
 
+
+
 \
 
 Unsigned Requests {.western}
@@ -189,7 +191,26 @@ Unsigned Requests {.western}
 You can create a new user either by passing password or social unique
 ID.
 
-\
+POST = /user/register
+
+| Name  | Type | Description |
+| ------------- | ------------- |------------- |
+| first_name| String |Passenger Firstname  |
+| last_name | String |Passenger Lastname |
+| email| Email  |Passenger Active e-mail Address |
+| phone| String  |Passenger Active cell phone number  |
+| password| String  |Passenger Password|
+| picture| file  |PAssenger Picture if any|
+| device_token | String  | device token for mobile |
+| device_type | String  | required value in:android,ios  |
+| bio| String  | for bio sign-in, this is optional |
+| address| String  |Passenger current address|
+| state| String  |Passenger current State  |
+| country| String  |Passenger Country|
+| zipcode| String  |Passenger Zip code|
+| login_by| String  | required value in:manual,facebook,google |
+
+
 
 \
 
