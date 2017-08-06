@@ -26,7 +26,7 @@ Version 1 API
 * [Getting Started](#)
 * [Authentication](#)
 * [Webhooks](#)
-* [Driver/Handler API Reference](https://github.com/Myrtilus/Docs/wiki/Provider-Side-API)
+* [Driver/Handler API Reference](https://github.com/Myrtilus/Docs/wiki/The-Passenger-Registration-API)
 
 ### Dispatcher / Affiliate Operations
 
