@@ -1,4 +1,4 @@
-Welcome to the Docs wiki!
+Welcome to the Myrtilus Docs!
 
 Version 1 API
 
