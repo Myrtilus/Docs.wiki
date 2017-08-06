@@ -387,35 +387,6 @@ this endpoint to get back the token.
 
 \
 
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
 
 \
 
@@ -430,12 +401,10 @@ passed along with the other request parameters.
 \
 
   -------------- ---------------- ------------ -----------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **X**          **id**           **int**      **User ID**
-
-  **X**          **token**        **string**   \
-                                               
+ | Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| id| Int |User ID |
+| X| token| String | \ |
   -------------- ---------------- ------------ -----------------
 
 \
@@ -470,40 +439,22 @@ to be updated.
 \
 
   -------------- ----------------- ------------ ----------------------------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  \              **first\_name**   **string**   \
-                                                
-
-  \              **last\_name**    **string**   \
-                                                
-
-  \              **email**         **string**   \
-                                                
-
-  \              **phone**         **string**   \
-                                                
-
-  \              **password**      **string**   \
-                                                
-
-  \              **picture**       **File**     **type should jpeg, bmp or png**
-                                                
-
-  \              **bio**           **string**   \
-                                                
-
-  \              **address**       **string**   \
-                                                
-
-  \              **state**         **string**   \
-                                                
-
-  \              **country**       **string**   \
-                                                
-
-  \              **zipcode**       **string**   \
-                                                
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | \ |
+| X| id| Int |User ID |
+| | first_name| String | \ |
+| | last_name| String | \ |
+| | phone| String | \ |
+| | password| String | \ |
+| X| picture| String | JPEG, BMP, PNG |
+| | bio| String | \ |
+| | address| String | \ |
+| | state| String | \ |
+| | country| String | \ |
+| | zipcode| Int | \ |
+| | new_password| String | \ |
+| | old_password| String | \ |
   -------------- ----------------- ------------ ----------------------------------
 
 \
@@ -543,20 +494,13 @@ Updates the user’s current location.
 \
 
   -------------- ---------------- ------------ -----------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **X**          **latitude**     **float**    \
-                                               
-
-  **X**          **longitude**    **float**    \
-                                               
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| latitude| float| geographic latitude drive by GPS|
+| X| longitude| float | geographic longitude drive by GPS|
+| X| token| String | Device Token |
+| X| id| Int | client user ID |                                            
   -------------- ---------------- ------------ -----------------
-
-\
-
-\
-
-\
 
 **Example Response**
 
@@ -595,22 +539,16 @@ Creates a thing if its not present. Else thing will get updated.
 \
 
   -------------- ---------------- ------------ ----------------------------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  \              **name**         **string**   \
-                                               
-
-  \              **age**          **number**   \
-                                               
-
-  \              **type**         **string**   \
-                                               
-
-  \              **notes**        **string**   \
-                                               
-
-  \              **picture**      **file**     **type should jpeg, bmp or png**
-                                               
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| name| String |Passenger Name|
+| X| age| int| Passenger Age|
+| X| type| Bool | accepted value true/false |
+| X| notes| String | a something you will forget, write it here |
+| X| token| String | \|
+| X| id| String | Passenger Unique ID|
+| X| picture| String | accept type jpeg, bmp or png|
+                                             
   -------------- ---------------- ------------ ----------------------------------
 
 \
@@ -631,14 +569,6 @@ Creates a thing if its not present. Else thing will get updated.
 
 \
 
-\
-
-\
-
-\
-
-\
-
 ### Adding Payment Token {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
 Generate the Customer ID from stripe by passing the stripe token. This
@@ -648,7 +578,7 @@ Customer ID will be used to charge the user.
 
 **API Endpoint**
 
-**api/payment/addCardToken**
+**/user/addcardtoken**
 
 \
 
@@ -663,9 +593,13 @@ Customer ID will be used to charge the user.
 \
 
   -------------- -------------------- ------------ -------------------------------------
-  **Required**   **Parameters**       **Format**   **Explanation**
-  **X**          **payment\_token**   **string**   **Stripe Customer ID**
-  **X**          **last\_four**       **number**   **last four digits of credit card**
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| payment_token| String |Stripe Generated Token|
+| X| last_four| String |last four digits of credit card|
+| X| token| String |Device token|
+| X| id| Int |Passenger ID|
+|  | card_type| Int |VISA or any|
   -------------- -------------------- ------------ -------------------------------------
 
 \
@@ -677,7 +611,7 @@ Customer ID will be used to charge the user.
 {
 
 "success":true,
-
+ "payments" 1,000.00
 }
 
 \
@@ -692,7 +626,7 @@ Removes the card associated with passed card\_id.
 
 **API Endpoint**
 
-**api/payment/deleteCardToken**
+**/user/deletecardtoken**
 
 \
 
@@ -700,30 +634,16 @@ Removes the card associated with passed card\_id.
 
 **POST**
 
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
 **Parameters**
 
 \
-
   -------------- ---------------- ------------ -----------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **X**          **card\_id**     **int**      \
-                                               
-  -------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| card_id| String | \ |  
+| X| token| String |Device Token|  
+| X| id| Int|Passenger ID|  
+ -------------- ---------------- ------------ -----------------
 
 \
 
@@ -734,7 +654,9 @@ Removes the card associated with passed card\_id.
 {
 
 "success":true,
-
+'error' : 46,
+'error_messages':46,
+'error_code':541
 }
 
 \
@@ -754,15 +676,18 @@ Removes the card associated with passed card\_id.
 
 **Request Method**
 
-**POST**
+**GET**
 
 \
 
 **Parameters**
-
-****No Parameters Required.
-
-\
+  -------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token |  
+| X| id| String |Passenger ID|  
+| | card_id| Int|credit card, if available|  
+ -------------- ---------------- ------------ -----------------
 
 \
 
