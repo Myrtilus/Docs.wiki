@@ -210,10 +210,10 @@ ID.
 \
 
  
-| Requrired | Name  | Type | Description |
+| Required | Name  | Type | Description |
 | ------------- | ------------- | ------------- |------------- |
-| X| first_name| String |Passenger Firstname  |
-| X| last_name | String |Passenger Lastname |
+| X| first_name| String |Passenger First name  |
+| X| last_name | String |Passenger Last name |
 | X| email| Email  |Passenger Active e-mail Address |
 | | phone| String  |Passenger Active cell phone number  |
 | X| password| String  |Passenger Password|
@@ -225,7 +225,7 @@ ID.
 | | state| String  |Passenger current State  |
 | | country| String  |Passenger Country|
 | | zipcode| String  |Passenger Zip code|
-| X| login_by| String  | required value in:manual,facebook,google |
+| X| login_by| String  | required value in:manual ,facebook ,google |
 
   -------------- ------------------------ ------------ -------------------------------------------------
 
@@ -292,7 +292,7 @@ this endpoint to get back the token.
 
 **API Endpoint**
 
-**/owner/login**
+**/user/login**
 
 \
 
@@ -307,20 +307,13 @@ this endpoint to get back the token.
 \
 
   -------------- ------------------------ ------------- -------------------------------------------------
-  **Required**   **Parameters**           **Format**    **Explanation**
-
-  **X**          **email**                **string**    **required if login\_by is manual**
-
-  **X**          **password**             **string**    **required if login\_by is manual**
-
-  **X**          **login\_by**            **integer**   **manual, facebook, google**
-
-  **X**          **device\_token**        **string**    \
-                                                        
-
-  **X**          **device\_type**         **string**    **android,ios**
-
-  **X**          **social\_unique\_id**   **string**    **required if login\_by is facebook or google**
+  | Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| login_by | login_by|accepted value manual,facebook,google  |
+| X| device_token | String | |
+| X| email| Email  |Passenger Registered e-mail Address |
+| X| password| String  |Passenger Registered Password|
+| X| device_type | String  | required value in:android,ios  |
   -------------- ------------------------ ------------- -------------------------------------------------
 
 \
