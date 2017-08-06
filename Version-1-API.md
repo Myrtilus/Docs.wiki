@@ -191,8 +191,25 @@ Unsigned Requests {.western}
 You can create a new user either by passing password or social unique
 ID.
 
-POST = /user/register
+\
 
+**API Endpoint**
+
+**/user/register**
+
+\
+
+**Request Method**
+
+**POST**
+
+\
+
+**Parameters**
+
+\
+
+ 
 | Name  | Type | Description |
 | ------------- | ------------- |------------- |
 | first_name| String |Passenger Firstname  |
@@ -210,68 +227,6 @@ POST = /user/register
 | zipcode| String  |Passenger Zip code|
 | login_by| String  | required value in:manual,facebook,google |
 
-
-
-\
-
-**API Endpoint**
-
-**/owner/register**
-
-\
-
-**Request Method**
-
-**POST**
-
-\
-
-**Parameters**
-
-\
-
-  -------------- ------------------------ ------------ -------------------------------------------------
-  **Required**   **Parameters**           **Format**   **Note**
-
-  **X**          **email**                **string**   \
-                                                       
-
-  **X**          **password**             **string**   **required if login\_by is manual**
-
-  **X**          **first\_name**          **string**   \
-                                                       
-
-  **X**          **last\_name**           **string**   \
-                                                       
-
-  **X**          **phone**                **string**   \
-                                                       
-
-  **X**          **picture**              **binary**   **type should jpeg, bmp or png**
-
-  **X**          **device\_token**        **string**   \
-                                                       
-
-  **X**          **device\_type**         **string**   **android, ios**
-
-  \              **bio**                  **string**   \
-                                                       
-
-  \              **zipcode**              **string**   \
-                                                       
-
-  \              **address**              **string**   \
-                                                       
-
-  \              **state**                **string**   \
-                                                       
-
-  \              **country**              **string**   \
-                                                       
-
-  **X**          **login\_by**            **string**   **manual, facebook, google**
-
-  **X**          **social\_unique\_id**   **string**   **required if login\_by is facebook or google**
   -------------- ------------------------ ------------ -------------------------------------------------
 
 \
