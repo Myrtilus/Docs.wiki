@@ -326,17 +326,6 @@ this endpoint to get back the token.
 
 \
 
-\
-
-\
-
-\
-
-\
-
-\
-
-\
 
 **Example Response**
 
