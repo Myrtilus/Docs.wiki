@@ -1478,52 +1478,13 @@ this endpoint to get back the token.
 | Required | Param | Type | Description |
 | ------------- | ------------- | ------------- |------------- |
 | X| login_by| String | manual, facebook, google|
-| X| device_token| Int| Passenger ID|
-| X| device_token| Int| Passenger ID|
-| X| device_token| Int| Passenger ID|
-| X| device_token| Int| Passenger ID|
-| X| device_token| Int| Passenger ID|
-| X| device_token| Int| Passenger ID|
+| X| device_token| String| FCM token|
+| X| device_type| String| android,ios|
+| X| email| Email| *required if login\_by is manual|
+| X| password| String| P*required if login\_by is manual|
+| X| social_unique_id| String| Social media id|
 
-
-  **Required**   **Parameters**           **Format**    **Explanation**
-
-  **X**          **email**                **string**    **required if login\_by is manual**
-
-  **X**          **password**             **string**    **required if login\_by is manual**
-
-  **X**          **login\_by**            **integer**   **manual, facebook, google**
-
-  **X**          **device\_token**        **string**    \
-                                                        
-
-  **X**          **device\_type**         **string**    **android,ios**
-
-  **X**          **social\_unique\_id**   **string**    **required if login\_by is facebook or google**
-  -------------- ------------------------ ------------- -------------------------------------------------
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
+-------------- ------------------------ ------------- -------------------------------------------------
 **Example Response**
 
 \
@@ -1588,8 +1549,6 @@ to be updated.
 
 **/provider/update**
 
-\
-
 **Request Method**
 
 **POST**
@@ -1597,59 +1556,51 @@ to be updated.
 \
 
 **Parameters**
-
-\
-
   -------------- ----------------- ------------ ----------------------------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  \              **first\_name**   **string**   \
-                                                
-
-  \              **last\_name**    **string**   \
-                                                
-
-  \              **email**         **string**   \
-                                                
-
-  \              **phone**         **string**   \
-                                                
-
-  \              **password**      **string**   \
-                                                
-
-  \              **picture**       **File**     **type should jpeg, bmp or png**
-                                                
-
-  \              **bio**           **string**   \
-                                                
-
-  \              **address**       **string**   \
-                                                
-
-  \              **state**         **string**   \
-                                                
-
-  \              **country**       **string**   \
-                                                
-
-  \              **zipcode**       **string**   \
-                                                
-  -------------- ----------------- ------------ ----------------------------------
-
-\
-
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| | first_name| String| Provider first name|
+| | last_name| String| Provider last name|
+| | phone| String| Provider active phone|
+| | password| String| Provider valid password|
+| | new_password| String| Provider valid new password|
+| | old_password| String| Provider old password|
+| | picture| String| type should jpeg, bmp or png |
+| | bio| String| Provider bio if any|
+| | address| String| Provider current address|
+| | state| String| Provider current state|
+| | country| String| Provider current country|
+| | zipcode| String| Provider zip code|
+| | car_model| String| Provider car model|
+| | car_number| String| Provider plate number|
+-------------- ----------------- ------------ ----------------------------------
 **Example Response**
 
-\
-
 {
-
-"success":true,
-
-}
-
-\
+       "success"  : true,
+       "id"  : "",
+       "first_name"  :"dave",
+       "last_name"  : "jordan",
+       "phone"  : "234234",
+       "email"  : "jordan@gmail.com",
+       "picture"  : "",
+       "bio"  : "",
+       "address"  : "",
+       "state"  : "",
+       "country"  : "",
+       "zipcode"  : "",
+       "login_by"  : "",
+       "social_unique_id"  : "",
+       "device_token"  : "",
+       "device_type"  : "",
+       "token"  : "",
+       "timezone"  : "",
+       "type"  : "",
+       "car_model"  : "MARTIZ01",
+       "car_number"  : "KJF-902",
+}       
 
 ### Update Provider Services {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
@@ -1659,7 +1610,7 @@ Updates the provider’s services and quotes for each service.
 
 **API Endpoint**
 
-**/provider\_services/update**
+**/provider_services/update**
 
 \
 
@@ -1670,37 +1621,22 @@ Updates the provider’s services and quotes for each service.
 \
 
 **Parameters**
-
-\
-
   -------------- ------------------------------ ------------ ---------------------
-  **Required**   **Parameters**                 **Format**   **Explanation**
-
-  **X**          **service**                    **array**    **service type id**
-
-  **X**          **service\_base\_price**       **array**    \
-                                                             
-
-  **X**          **service\_price\_distance**   **array**    \
-                                                             
-
-  **X**          **service\_price\_time**       **array**    \
-                                                             
-  -------------- ------------------------------ ------------ ---------------------
-
-\
-
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| | service_base_price| Int| base rate|
+| | service_price_distance| Int| rate distance|
+| | service_price_time| Int| time rate|
+| | service| Int Array| |
+ -------------- ------------------------------ ------------ ---------------------
 **Example Response**
-
-\
-
 {
 
 "success":true,
 
 }
-
-\
 
 ### Get Provider Services {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
@@ -1710,7 +1646,7 @@ Updates the provider’s current location.
 
 **API Endpoint**
 
-**/provider/services\_details**
+**/provider/services_details**
 
 \
 
@@ -1718,8 +1654,13 @@ Updates the provider’s current location.
 
 **GET**
 
-\
-
+**Parameters**
+ -------------- ------------------------------ ------------ ---------------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+ -------------- ------------------------------ ------------ ---------------------
 **Example Response**
 
 **{**
@@ -1773,18 +1714,14 @@ Updates the provider’s current location.
 \
 
 **Parameters**
-
-\
-
   -------------- ---------------- ------------ -----------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **X**          **latitude**     **float**    \
-                                               
-
-  **X**          **longitude**    **float**    \
-                                               
-  -------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| latitude| Float| current latitude|
+| X| longitude| Float| current longitude|
+ -------------- -------------- -------------- --------------
 
 \
 
@@ -1795,11 +1732,12 @@ Updates the provider’s current location.
 {
 
 "success":true,
-
+"is_active" : true,
+"is_approved" : true,
+"is_active_txt" : true
 }
 
 \
-
 ### Toggle Provider’s State {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
 Toggles the availability of the provider.
@@ -1819,9 +1757,12 @@ Toggles the availability of the provider.
 \
 
 **Parameters**
-
-****No Parameters required.
-
+  -------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+ -------------- -------------- -------------- --------------
 \
 
 **Example Response**
@@ -1830,9 +1771,8 @@ Toggles the availability of the provider.
 
 {
 
-“is\_active”:0,
-
-"success":true,
+  "is_active":0,
+  "success":true
 
 }
 
@@ -1859,23 +1799,21 @@ provider is available.
 
 **Parameters**
 
-****No Parameters required.
-
-\
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+-------------- -------------- -------------- --------------
 
 **Example Response**
-
-\
-
 {
 
-“is\_active”:0,
+  “is\_active”:0,
 
-"success":true,
+  "success":true,
 
 }
-
-\
 
 ### Retrieve all active service requests {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
@@ -1897,14 +1835,13 @@ Retrieves all the unresponded service requests.
 
 **Parameters**
 
-****No Parameters required.
-
-\
-
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+-------------- -------------- -------------- --------------
 **Example Response**
-
-\
-
 {
 
 success: true,
@@ -1937,24 +1874,17 @@ provider profile, Bill profile, request status etc.
 \
 
 **Request Method**
-
 **GET**
 
-\
-
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| Requested ID|
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **x**          **request\_id**   **int**      \
-                                                
-  -------------- ----------------- ------------ -----------------
-
-\
-
+-------------- -------------- -------------- --------------
 **Example Response**
 
 {
@@ -2050,24 +1980,24 @@ Returns the id of the ongoing request.
 \
 
 **Request Method**
-
 **GET**
 
-\
-
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
 
-****No Parameters required
-
-\
-
+-------------- -------------- -------------- --------------
 **Example Response**
 
 {
 
-request\_id: "1",
-
-success:true,
+   "request\_id": "1",
+   "is_approved":true,
+   "is_available":true,
+  "success":true
 
 }
 
@@ -2088,35 +2018,20 @@ with the timestamps for each location.
 
 **/provider/requestpath**
 
-\
-
 **Request Method**
-
 **GET**
 
-\
-
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| requested ID|
+| | ts| Timestamp| current date and time|
 
-\
-
-  -------------- ----------------- --------------- ---------------------
-  **Required**   **Parameters**    **Format**      **Explanation**
-
-  **X**          **request\_id**   **int**         \
-                                                   
-
-  \              **ts**            **Date Time**   Sample Input
-                                                   
-                                                   2014-11-17 05:59:40
-  -------------- ----------------- --------------- ---------------------
-
-\
-
+-------------- ---------------- ------------ -----------------
 **Example Response**
-
-\
-
 {
 
 "success": true,
@@ -2193,16 +2108,16 @@ Return the list of all previous requests of a particular users.
 
 **Parameters**
 
-No Parameters required
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| | from_date| Date| date from|
+| | to_date| Date| date to|
 
-\
-
-\
-
+-------------- ---------------- ------------ -----------------
 **Example Response**
-
-\
-
 {
 
 "success": true,
@@ -2274,36 +2189,30 @@ request. Else request switches to next available provider.
 \
 
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| accepted| Bool| |
+| | datetime| Timestamp| current date and time|
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **accepted**      **int**      \
-                                                
-  -------------- ----------------- ------------ -----------------
-
-\
-
+-------------- ---------------- ------------ -----------------
 **Example Response**
-
-\
-
 {
-
-"success":true,
-
-}
-
-\
-
-\
-
-\
+        "request_id" : 12,
+        "status" : true,
+        "confirmed_walker" : true,
+        "is_walker_started" : true,
+        "is_walker_arrived" : true,
+        "is_walk_started" : true,
+        "is_completed" : true,
+        "is_walker_rated" : true,
+        "is_cancelled" : false,
+        "walker" : {},
+        "bill" : 200.00
+}        
 
 ### Provider Started {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
@@ -2321,37 +2230,57 @@ This has to be called when provider starts from his place.
 
 **POST**
 
-\
-
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| latitude| Bool| current latitude |
+| X| longitude| Timestamp| current longitude|
+| | bearing| Float| |
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **latitude**      **float**    \
-                                                
-
-  **X**          **longitude**     **float**    \
-                                                
-  -------------- ----------------- ------------ -----------------
-
-\
-
+-------------- ---------------- ------------ -----------------
 **Example Response**
-
-\
-
 {
-
-"success":true,
-
+        "success" : true,
+        "request_id" : 12,
+        "status" : 1,
+        "confirmed_walker" : 12,
+        "is_walker_started" : true,
+        "is_walker_arrived" : true,
+        "is_walk_started" : true,
+        "is_completed" : true,
+        "is_walker_rated" : true,
+        "walker" : 
+                {
+                        "first_name" : "Jordan",
+                        "last_name" : "James";
+                        "phone" : "+898890";
+                        "bio" : "";
+                        "picture" : ";
+                        "latitude" : 7.009;
+                        "longitude" : 28.23444;
+                        "type" : 1;
+                        "rating" : 100.00;
+                        "num_rating" : 0;
+                        "car_model" : MATIZ1;
+                        "car_number" : KJF-902;
+                }
+        ,
+        "payment_mode" : {payment object},
+        "bill" : {
+                        "distance" : 2km;
+                        "unit" : "KM";
+                        "time" : "8:00 AM";
+                        "base_price" : "400.00";
+                        "distance_cost" : "800.00";
+                        "time_cost" : 4.5 MIN;
+                        "total" : 1,200 ;
+                        "is_paid" : true ;
+        }
 }
-
 \
 
 ### Provider Arrived {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
@@ -2373,32 +2302,56 @@ This has to be called when provider reaches user’s place.
 \
 
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| latitude| Bool| current latitude |
+| X| longitude| Timestamp| current longitude|
+| | bearing| Float| |
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **latitude**      **float**    \
-                                                
-
-  **X**          **longitude**     **float**    \
-                                                
-  -------------- ----------------- ------------ -----------------
-
-\
-
+-------------- ---------------- ------------ -----------------
 **Example Response**
 
-\
-
 {
-
-"success":true,
-
+        "success" : true,
+        "request_id" : 12,
+        "status" : 1,
+        "confirmed_walker" : 12,
+        "is_walker_started" : true,
+        "is_walker_arrived" : true,
+        "is_walk_started" : true,
+        "is_completed" : true,
+        "is_walker_rated" : true,
+        "walker" : 
+                {
+                        "first_name" : "Jordan",
+                        "last_name" : "James";
+                        "phone" : "+898890";
+                        "bio" : "";
+                        "picture" : ";
+                        "latitude" : 7.009;
+                        "longitude" : 28.23444;
+                        "type" : 1;
+                        "rating" : 100.00;
+                        "num_rating" : 0;
+                        "car_model" : MATIZ1;
+                        "car_number" : KJF-902;
+                }
+        ,
+        "payment_mode" : {payment object},
+        "bill" : {
+                        "distance" : 2km;
+                        "unit" : "KM";
+                        "time" : "8:00 AM";
+                        "base_price" : "400.00";
+                        "distance_cost" : "800.00";
+                        "time_cost" : 4.5 MIN;
+                        "total" : 1,200 ;
+                        "is_paid" : true ;
+        }
 }
 
 \
@@ -2426,21 +2379,17 @@ This has to be called when provider reaches user’s place.
 \
 
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| latitude| Bool| current latitude |
+| X| longitude| Timestamp| current longitude|
+| | bearing| Float| |
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **latitude**      **float**    \
-                                                
-
-  **X**          **longitude**     **float**    \
-                                                
-  -------------- ----------------- ------------ -----------------
+-------------- ---------------- ------------ ------------------
 
 \
 
@@ -2449,9 +2398,42 @@ This has to be called when provider reaches user’s place.
 \
 
 {
-
-"success":true,
-
+        "success" : true,
+        "request_id" : 12,
+        "status" : 1,
+        "confirmed_walker" : 12,
+        "is_walker_started" : true,
+        "is_walker_arrived" : true,
+        "is_walk_started" : true,
+        "is_completed" : true,
+        "is_walker_rated" : true,
+        "walker" : 
+                {
+                        "first_name" : "Jordan",
+                        "last_name" : "James";
+                        "phone" : "+898890";
+                        "bio" : "";
+                        "picture" : ";
+                        "latitude" : 7.009;
+                        "longitude" : 28.23444;
+                        "type" : 1;
+                        "rating" : 100.00;
+                        "num_rating" : 0;
+                        "car_model" : MATIZ1;
+                        "car_number" : KJF-902;
+                }
+        ,
+        "payment_mode" : {payment object},
+        "bill" : {
+                        "distance" : 2km;
+                        "unit" : "KM";
+                        "time" : "8:00 AM";
+                        "base_price" : "400.00";
+                        "distance_cost" : "800.00";
+                        "time_cost" : 4.5 MIN;
+                        "total" : 1,200 ;
+                        "is_paid" : true ;
+        }
 }
 
 \
@@ -2477,33 +2459,28 @@ This has to be called to update the location of the service.
 \
 
 **Parameters**
+-------------- ---------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| latitude| Bool| current latitude |
+| X| longitude| Timestamp| current longitude|
+| | bearing| Float| |
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **latitude**      **float**    \
-                                                
-
-  **X**          **longitude**     **float**    \
-                                                
-  -------------- ----------------- ------------ -----------------
-
-\
-
+-------------- ---------------- ------------ ------------------
 **Example Response**
-
-\
-
 {
-
-"success":true,
-
-}
+	'success' : true,
+	'dest_latitude' : 7.23645,
+	'dest_longitude' : 28.34233,
+	'payment_type' : "Cash",
+	'is_cancelled' : false,
+	'distance' : 4.00,
+	'unit' : KM,
+	'time' : "8:15 AM",
+}	
 
 \
 
