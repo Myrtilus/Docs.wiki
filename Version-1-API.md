@@ -751,10 +751,11 @@ friends to earn credits if the user signs up.
 \
 
   -------------- ---------------- ------------ -----------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **X**          **code**         **string**   \
-                                               
+ | Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| referral_code| String | referral Code|
+| X| token| String | Device Token|
+| X| id| String | Passenger Id|
   -------------- ---------------- ------------ -----------------
 
 \
@@ -805,19 +806,31 @@ No parameters required.
 \
 
 {
-
-success: true,
-
-referral\_code: "PRABHA",
-
-total\_referrals: "1",
-
-amount\_earned: "10.00",
-
-amount\_spent: "0.00",
-
-balance\_amount: 10
-
+'success': true,
+'id' :11 ,
+'first_name' : "Dave",
+'last_name' : "Jordan",
+'phone' : "+12345677",
+'email' : "Jordan@gmail.com",
+'picture' : "",
+'bio' : "",
+'address' : "",
+'state' : "",
+'country' : "",
+'zipcode' : "",
+'login_by' : "",
+'social_unique_id' : 12132,
+'device_token' : "1231svsADAs3rw",
+'device_type' : "android",
+'timezone' : "",
+'token' : "asdasd23423fvx531",
+'referral_code' : "asd31",
+'is_referee' : true,
+'promo_count' : 12,
+'is_referral_active' : true,
+'is_referral_active_txt' : "asdas",
+'is_promo_active' : true,
+'is_promo_active_txt' : "aadasda",
 }
 
 \
@@ -846,32 +859,39 @@ who has referred him will get credits.
 \
 
   -------------- -------------------- ------------ -----------------
-  **Required**   **Parameters**       **Format**   **Explanation**
-
-  **X**          **referral\_code**   **string**   \
-                                                   
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| referral_code| String | referral Code|
+| X| token| String | Device token|
+| X| id| Int | Passenger ID |
+| X| is_skip| Bool | True or false value|
   -------------- -------------------- ------------ -----------------
 
-\
-
-\
-
-\
-
 **Example Response**
-
-\
-
 {
-
-"success":true,
-
+'success': true,
+'id' :11 ,
+'first_name' : "Dave",
+'last_name' : "Jordan",
+'phone' : "+12345677",
+'email' : "Jordan@gmail.com",
+'picture' : "",
+'bio' : "",
+'address' : "",
+'state' : "",
+'country' : "",
+'zipcode' : "",
+'login_by' : "",
+'social_unique_id' : 12132,
+'device_token' : "1231svsADAs3rw",
+'device_type' : "android",
+'timezone' : "",
+'token' : "asdasd23423fvx531",
+'referral_code' : "asd31",
+'is_referee' : true,
+'promo_count' : 12
 }
-
 \
-
-\
-
 ### Get available Providers {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
 Retrieves all available providers given the request parameters. Check if
@@ -881,38 +901,21 @@ tab.
 \
 
 **API Endpoint**
-
 **/user/getproviders**
 
-\
-
 **Request Method**
-
 **POST**
 
-\
-
 **Parameters**
-
-\
-
   -------------- ---------------- ------------ -----------------------------------------------------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **x**          **longitude**    **float**    \
-                                               
-
-  **x**          **longitude**    **float**    \
-                                               
-
-  **x**          **distance**     **int**      **The distance radius in which the providers should be.**
-
-  **x**          **type**         **array**    **All the service type id as array.**
-  -------------- ---------------- ------------ -----------------------------------------------------------
-
-\
-
-\
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | referral Code|
+| X| id| String | referral Code|
+| X| latitude| String | referral Code|
+| X| longitude| String | referral Code|
+| | type| String | |
+ -------------- ---------------- ------------ -----------------------------------------------------------
 
 **Example Response**
 
@@ -931,6 +934,8 @@ tab.
 **"id":****"1"****,**
 
 **"distance":****"1.0712398612872915"**
+**"latitude":****"7.8454"**,**
+**"longitude":****"28.34423"**,**
 
 **}**
 
