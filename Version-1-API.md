@@ -2494,7 +2494,7 @@ This has to be called when provider reaches user’s place.
 
 **API Endpoint**
 
-**/provider/requestwalkercompleted**
+**/provider/requestwalkcompleted**
 
 \
 
@@ -2505,26 +2505,18 @@ This has to be called when provider reaches user’s place.
 \
 
 **Parameters**
-
-\
-
   -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| latitude| Bool| current latitude |
+| X| longitude| Timestamp| current longitude|
+| X| distance| Float| distance|
+| X| time| Time| |
+| | bearing| Float| |
 
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **latitude**      **float**    \
-                                                
-
-  **X**          **longitude**     **float**    \
-                                                
-
-  **X**          **distance**      **float**    \
-                                                
-
-  **X**          **time**          **float**    \
-                                                
   -------------- ----------------- ------------ -----------------
 
 \
@@ -2551,10 +2543,6 @@ is\_paid : 1
 
 \
 
-\
-
-\
-
 ### Reviewing a User {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
 Posting a rating and review for a request.
@@ -2574,28 +2562,16 @@ Posting a rating and review for a request.
 \
 
 **Parameters**
-
-\
-
   -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **rating**        **int**      \
-                                                
-
-  **X**          **comment**       **string**   \
-                                                
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Provider ID|
+| X| request_id| Int| |
+| X| comment| String| current latitude |
+| | rating| Int | current longitude|
   -------------- ----------------- ------------ -----------------
-
-\
-
 **Example Response**
-
-\
-
 {
 
 "success":true,
@@ -2608,19 +2584,6 @@ Posting a rating and review for a request.
 
 \
 
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
 
 \
 
