@@ -1465,9 +1465,7 @@ this endpoint to get back the token.
 
 **API Endpoint**
 
-**/owner/login**
-
-\
+**/provider/login**
 
 **Request Method**
 
@@ -1476,10 +1474,18 @@ this endpoint to get back the token.
 \
 
 **Parameters**
-
-\
-
   -------------- ------------------------ ------------- -------------------------------------------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| login_by| String | manual, facebook, google|
+| X| device_token| Int| Passenger ID|
+| X| device_token| Int| Passenger ID|
+| X| device_token| Int| Passenger ID|
+| X| device_token| Int| Passenger ID|
+| X| device_token| Int| Passenger ID|
+| X| device_token| Int| Passenger ID|
+
+
   **Required**   **Parameters**           **Format**    **Explanation**
 
   **X**          **email**                **string**    **required if login\_by is manual**
