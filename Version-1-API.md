@@ -108,74 +108,6 @@
 
 \
 
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
-\
-
 User Side API {.western}
 =============
 
@@ -969,33 +901,27 @@ setting is 2. Can be set from admin panel, settings tab.
 \
 
   -------------- ------------------ ------------ -----------------
-  **Required**   **Parameters**     **Format**   **Explanation**
-
-  **x**          **request\_id**    **int**      \
-                                                 
-
-  **x**          **provider\_id**   **int**      \
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| String | Passenger ID|
+| X| provider_id| String | referral Code|
+| | latitude| String | Passenger Latitude|
+| | longitude| String | Passenger Longitude|
+| | type| String | |
+| | request_id| String | selected requested ID |
                                                  
   -------------- ------------------ ------------ -----------------
-
-\
-
-\
 
 **Example Response**
 
 \
 
-**{**
-
-**"success":****true****,**
-
-**"request\_id":****"44"**
-
-**}**
-
+{
+  "success":true,
+  "request_id":44
+}
 \
-
 ### Cancel Request {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
 Cancels a request during display of providers or after selecting
@@ -1024,7 +950,13 @@ admin panel, settings tab.
   **Required**   **Parameters**    **Format**   **Explanation**
 
   **x**          **request\_id**   **int**      \
-                                                
+  
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| String | Device token|
+| X| request_id| Int| Passenger ID| 
+                                             
   -------------- ----------------- ------------ -----------------
 
 \
@@ -1038,7 +970,7 @@ admin panel, settings tab.
 **{**
 
 **"success":****true****,**
-
+**"refund":**** 1000***,**
 **"deleted request\_id":****"44"**
 
 **}**
@@ -1073,33 +1005,53 @@ tab.
 \
 
   -------------- ---------------- ------------ -----------------------------------------------------------
-  **Required**   **Parameters**   **Format**   **Explanation**
-
-  **x**          **longitude**    **float**    \
-                                               
-
-  **x**          **longitude**    **float**    \
-                                               
-
-  **x**          **distance**     **int**      **The distance radius in which the providers should be.**
-
-  \              **type**         **int**      \
-                                               
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int | Passenger ID|
+| X| latitude| Float | Passenger Current latitude|
+| X| longitude| Float | Passenger Current longitude |
+| | d_latitude| Float | Passenger destination latitude|
+| | d_longitude| Float | Passenger destination longitude|
+| | create_date_time| timestamp | Created date and time|
+| | payment_mode| String | Mode of payment|
+| | payment_opt| String | Chosen payment option |
+| | time_zone| String | Passenger timezone|
+| | src_address| String | Passenger Source Address| 
+| | dest_address| String | Passenger Destination Address| 
+| | promo_code| String | Passenger Promo code| 
+| | type| String | Passenger Promo code|                                              
   -------------- ---------------- ------------ -----------------------------------------------------------
-
-\
-
-\
 
 **Example Response**
 
 \
 
-**{**
-
-**"success":true,**
-
-**}**
+{
+	"success":true,
+	"unique_id":1,
+	"is_referral_active":"1",
+	"is_referral_active_txt":"referral on",
+	"is_promo_active":"1",
+	"is_promo_active_txt":"promo on",
+	"request_id":183,
+	"walker":	
+		{
+			"unique_id":1,
+			"id":"8",
+			"first_name":"Rideshare-driver",
+			"last_name":"Test",
+			"phone":"+639197069346",
+			"picture":"","bio":"",
+			"latitude":"7.0833",
+			"longitude":"125.6186206",
+			"type":"1",
+			"car_model":"12345",
+			"car_number":"0",
+			"rating":4.4,
+			"num_rating":5
+		}
+}
 
 \
 
@@ -1116,26 +1068,19 @@ provider profile, Bill profile, request status etc.
 
 **/user/getrequest**
 
-\
-
 **Request Method**
 
 **GET**
 
-\
-
 **Parameters**
+-------------- ----------------- ------------ -----------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| request_id| Int| Requested ID|
+| X| id| Int | Passenger ID |
 
-\
-
-  -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **x**          **request\_id**   **int**      \
-                                                
-  -------------- ----------------- ------------ -----------------
-
-\
+-------------- ----------------- ------------ -----------------
 
 **Example Response**
 
@@ -1194,18 +1139,21 @@ Returns the id of the ongoing request.
 \
 
 **Parameters**
+------------------------------------------------------------------------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Passenger ID|
 
-****No Parameters required
-
+------------------------------------------------------------------------------
 \
 
 **Example Response**
 
 {
 
-request\_id: "1",
-
-success:true,
+  request\_id: "1",
+  success:true,
 
 }
 
@@ -1237,21 +1185,16 @@ completed the request.
 \
 
   -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
-
-  **X**          **request\_id**   **int**      \
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Passenger ID|
+| X| request_id| Int| Request ID to be Cancel|
+| | cancel_reason| String| options : Driver delayed,I have changed my mind,I want to book another cab |
                                                 
   -------------- ----------------- ------------ -----------------
 
-\
-
-\
-
-\
-
 **Example Response**
-
-\
 
 **{**
 
@@ -1287,14 +1230,13 @@ with the timestamps for each location.
 \
 
   -------------- ----------------- --------------- ---------------------
-  **Required**   **Parameters**    **Format**      **Explanation**
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Passenger ID|
+| X| request_id| Int| Requested ID |
+| X| ts| Timestamp| Current date and time|
 
-  **X**          **request\_id**   **int**         \
-                                                   
-
-  \              **ts**            **Date Time**   Sample Input
-                                                   
-                                                   2014-11-17 05:59:40
   -------------- ----------------- --------------- ---------------------
 
 \
@@ -1378,9 +1320,15 @@ Return the list of all previous requests of a particular users.
 \
 
 **Parameters**
+-----------------------------------------------------------------
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Passenger ID|
+| | from_date| Date| Date from|
+| | to_date| Date| Date to|
 
-No Parameters required
-
+-----------------------------------------------------------------
 \
 
 \
@@ -1465,17 +1413,15 @@ Posting a rating and review for a request.
 \
 
   -------------- ----------------- ------------ -----------------
-  **Required**   **Parameters**    **Format**   **Explanation**
+| Required | Param | Type | Description |
+| ------------- | ------------- | ------------- |------------- |
+| X| token| String | Device token|
+| X| id| Int| Passenger ID|
+| X| comment| String| Passenger Comment|
+| X| request_id| Int|Requested ID|
+| X| rating| Int| |
 
-  **X**          **request\_id**   **int**      \
-                                                
-
-  **X**          **rating**        **int**      \
-                                                
-
-  **X**          **comment**       **string**   \
-                                                
-  -------------- ----------------- ------------ -----------------
+-------------- ----------------- ------------ -----------------
 
 \
 
@@ -1498,6 +1444,8 @@ Posting a rating and review for a request.
 \
 
 \
+------------------------------------------------------------------------------------------------------------
+
 
 Provider Side API {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 =================
