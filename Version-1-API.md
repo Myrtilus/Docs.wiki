@@ -448,58 +448,6 @@ Updates the user’s current location.
 
 \
 
-### Updating Thing {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
-
-Creates a thing if its not present. Else thing will get updated.
-
-\
-
-**API Endpoint**
-
-**/user/updatething**
-
-\
-
-**Request Method**
-
-**POST**
-
-\
-
-**Parameters**
-
-\
-
-  -------------- ---------------- ------------ ----------------------------------
-| Required | Param | Type | Description |
-| ------------- | ------------- | ------------- |------------- |
-| X| name| String |Passenger Name|
-| X| age| int| Passenger Age|
-| X| type| Bool | accepted value true/false |
-| X| notes| String | a something you will forget, write it here |
-| X| token| String | \|
-| X| id| String | Passenger Unique ID|
-| X| picture| String | accept type jpeg, bmp or png|
-                                             
-  -------------- ---------------- ------------ ----------------------------------
-
-\
-
-**Example Response**
-
-\
-
-{
-
-"success":true,
-
-}
-
-\
-
-\
-
-\
 
 ### Adding Payment Token {.western style="line-height: 100%; page-break-inside: avoid; page-break-after: avoid"}
 
